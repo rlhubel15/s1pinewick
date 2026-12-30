@@ -1,0 +1,10 @@
+{
+  "name": "pinewick-salesforce-workspace-tests",
+  "private": true,
+  "scripts": {
+    "test:unit": "sfdx-lwc-jest"
+  },
+  "devDependencies": {
+    "@salesforce/sfdx-lwc-jest": "8.0.2"
+  }
+}

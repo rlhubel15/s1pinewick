@@ -1,0 +1,193 @@
+<template>
+    <main class="return-page" aria-label={labels.pageTitle}>
+        <header class="page-header">
+            <h1>{labels.pageTitle}</h1>
+            <p>{labels.pageIntro}</p>
+        </header>
+        <div class="notice notice-info" role="status">{labels.trainingBanner}</div>
+        <template if:true={hasSubmission}>
+            <div class="notice notice-success" role="status">
+                {labels.submissionReceived} <strong>{submissionReference}</strong> — {labels.simulatedNotice}
+            </div>
+        </template>
+        <template if:true={errorMessage}>
+            <div class="notice notice-error" role="alert">{errorMessage}</div>
+        </template>
+        <template if:true={isLoading}>
+            <lightning-spinner alternative-text={labels.pageTitle} size="small"></lightning-spinner>
+        </template>
+
+        <template if:true={hasOrders}>
+            <section class="order-picker" aria-label={labels.orderSelectLabel}>
+                <lightning-combobox
+                    label={labels.orderSelectLabel}
+                    placeholder={labels.orderSelectPlaceholder}
+                    value={selectedOrderSummaryId}
+                    options={orderOptions}
+                    onchange={handleOrderChange}
+                    disabled={orderSelectionDisabled}>
+                </lightning-combobox>
+            </section>
+        </template>
+        <template if:true={showNoOrders}>
+            <div class="empty-state" role="status">{labels.noOrders}</div>
+        </template>
+
+        <template if:true={showNoOrderLines}>
+            <div class="empty-state" role="status">{labels.noOrderLines}</div>
+        </template>
+
+        <template if:true={hasLines}>
+            <template if:false={isReviewing}>
+                <div class="selection-toolbar">
+                    <p class="muted">{labels.selectAllHint}</p>
+                    <lightning-button variant="neutral" label={labels.selectAllEligible}
+                        onclick={handleSelectAll} data-action="select-all" disabled={selectAllDisabled}>
+                    </lightning-button>
+                </div>
+                <section class="line-list" aria-label={labels.lineListHeading}>
+                <template for:each={lines} for:item="line">
+                    <article class="line-card" key={line.lineKey}>
+                        <div class="line-grid">
+                            <div class="line-product">
+                                <lightning-input
+                                    type="checkbox"
+                                    checked={line.selected}
+                                    disabled={line.selectionDisabled}
+                                    data-line-key={line.lineKey}
+                                    data-line-select="true"
+                                    onchange={handleSelect}
+                                    label={labels.selectLine}>
+                                </lightning-input>
+                                <div>
+                                    <h2>{line.productName}</h2>
+                                    <p class="muted">{labels.orderLine} {line.lineNumber}</p>
+                                </div>
+                            </div>
+                            <div class="line-fact">
+                                <p class="field-label">{labels.shipped}</p>
+                                <template if:true={line.shipDate}>
+                                    <p><lightning-formatted-date-time value={line.shipDate} year="numeric" month="short" day="2-digit"></lightning-formatted-date-time></p>
+                                </template>
+                                <template if:false={line.shipDate}>
+                                    <p>{labels.shipmentDateMissing}</p>
+                                </template>
+                            </div>
+                            <div class="line-fact">
+                                <p class="field-label">{labels.remainingQuantity}</p>
+                                <p>{line.quantityAvailable}</p>
+                            </div>
+                            <div class="line-status">
+                                <span class={line.statusClass}>{line.statusLabel}</span>
+                                <p class="status-reason">{line.reason}</p>
+                                <template if:true={line.branchDropoffOnly}>
+                                    <p class="muted">{labels.dropoffOnly}</p>
+                                </template>
+                            </div>
+                        </div>
+
+                        <div class="condition-inputs">
+                            <p class="field-label">{labels.conditionPrompt}</p>
+                            <div class="condition-options">
+                                <lightning-input type="checkbox" checked={line.defective}
+                                    data-line-key={line.lineKey} data-condition="defective"
+                                    onchange={handleConditionChange} disabled={conditionInputsDisabled}
+                                    label={labels.conditionDefective}>
+                                </lightning-input>
+                                <template if:true={line.showOpenedGearCondition}>
+                                    <lightning-input type="checkbox" checked={line.openedSafetyGear}
+                                        data-line-key={line.lineKey} data-condition="openedSafetyGear"
+                                        onchange={handleConditionChange} disabled={conditionInputsDisabled}
+                                        label={labels.conditionOpenedGear}>
+                                    </lightning-input>
+                                </template>
+                                <template if:true={line.showUsedToolCondition}>
+                                    <lightning-input type="checkbox" checked={line.usedPowerTool}
+                                        data-line-key={line.lineKey} data-condition="usedPowerTool"
+                                        onchange={handleConditionChange} disabled={conditionInputsDisabled}
+                                        label={labels.conditionUsedTool}>
+                                    </lightning-input>
+                                </template>
+                            </div>
+                        </div>
+
+                        <template if:true={line.selected}>
+                            <div class="input-row">
+                                <lightning-input type="number" min="1" max={line.quantityAvailable} step="1"
+                                    value={line.returnQuantity} data-line-key={line.lineKey} data-line-quantity="true" onchange={handleQuantity}
+                                    disabled={inputsDisabled} label={labels.returnQuantity}>
+                                </lightning-input>
+                                <lightning-combobox value={line.returnReason} options={reasonOptions}
+                                    data-line-key={line.lineKey} onchange={handleReason}
+                                    disabled={inputsDisabled} label={labels.returnReason}>
+                                </lightning-combobox>
+                            </div>
+                        </template>
+                    </article>
+                </template>
+            </section>
+
+                <footer class="page-footer">
+                    <p class="muted">{labels.selectedCount} {selectedCount}</p>
+                    <lightning-button variant="brand" label={labels.reviewButton} onclick={handleReview}
+                        data-action="review" disabled={reviewDisabled}>
+                    </lightning-button>
+                </footer>
+            </template>
+
+            <template if:true={isReviewing}>
+                <section class="review-panel" data-step="review" aria-label={labels.reviewHeading}>
+                    <header class="review-header">
+                        <h2>{labels.reviewHeading}</h2>
+                        <p>{labels.reviewIntro}</p>
+                    </header>
+                    <div class="notice notice-info review-disclaimer" role="note">{labels.reviewDisclaimer}</div>
+                    <div class="review-list">
+                        <template for:each={reviewLines} for:item="line">
+                            <article class="review-line" key={line.lineKey} data-review-line-key={line.lineKey}>
+                                <div class="review-product">
+                                    <h3>{line.productName}</h3>
+                                    <p class="muted">{labels.orderLine} {line.lineNumber}</p>
+                                    <template if:true={line.branchDropoffOnly}>
+                                        <p class="muted">{labels.dropoffOnly}</p>
+                                    </template>
+                                </div>
+                                <dl class="review-facts">
+                                    <div>
+                                        <dt>{labels.reviewQuantity}</dt>
+                                        <dd>{line.returnQuantity}</dd>
+                                    </div>
+                                    <div>
+                                        <dt>{labels.returnReason}</dt>
+                                        <dd>{line.returnReason}</dd>
+                                    </div>
+                                    <div>
+                                        <dt>{labels.demoFeeLabel}</dt>
+                                        <dd><lightning-formatted-number data-fee-for={line.lineKey}
+                                            value={line.demoFeeAmount} format-style="currency" currency-code="USD"
+                                            maximum-fraction-digits="2">
+                                        </lightning-formatted-number></dd>
+                                    </div>
+                                </dl>
+                            </article>
+                        </template>
+                    </div>
+                    <div class="review-total">
+                        <span>{labels.demoFeeTotalLabel}</span>
+                        <strong><lightning-formatted-number data-fee-total value={demoFeeTotal}
+                            format-style="currency" currency-code="USD" maximum-fraction-digits="2">
+                        </lightning-formatted-number></strong>
+                    </div>
+                    <footer class="page-footer review-footer">
+                        <lightning-button variant="neutral" label={labels.editSelection}
+                            onclick={handleEditSelection} data-action="back" disabled={editSelectionDisabled}>
+                        </lightning-button>
+                        <lightning-button variant="brand" label={labels.confirmSubmit}
+                            onclick={handleSubmit} data-action="confirm" disabled={confirmSubmitDisabled}>
+                        </lightning-button>
+                    </footer>
+                </section>
+            </template>
+        </template>
+    </main>
+</template>
