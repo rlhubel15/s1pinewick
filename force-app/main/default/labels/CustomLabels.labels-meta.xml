@@ -1,0 +1,547 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomLabels xmlns="http://soap.sforce.com/2006/04/metadata">
+    <labels>
+        <fullName>Return_Condition_Defective</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Buyer reports defective product</shortDescription>
+        <value>The product is defective</value>
+    </labels>
+    <labels>
+        <fullName>Return_Condition_Opened_Gear</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Buyer reports opened safety gear</shortDescription>
+        <value>Safety gear has been opened</value>
+    </labels>
+    <labels>
+        <fullName>Return_Condition_Prompt</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Buyer condition prompt</shortDescription>
+        <value>Tell us about the condition of this line.</value>
+    </labels>
+    <labels>
+        <fullName>Return_Condition_Used_Tool</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Buyer reports used power tool</shortDescription>
+        <value>Power tool has been used</value>
+    </labels>
+    <labels>
+        <fullName>Return_Days_Ago</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Sample shipment age suffix</shortDescription>
+        <value>days ago</value>
+    </labels>
+    <labels>
+        <fullName>Return_Dropoff_Only</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Hazmat dropoff note</shortDescription>
+        <value>Branch drop-off only — parcel instructions are not available for this item.</value>
+    </labels>
+    <labels>
+        <fullName>Return_Error_Invalid_Quantity</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Invalid return quantity error</shortDescription>
+        <value>Enter a whole-number quantity no greater than the available amount.</value>
+    </labels>
+    <labels>
+        <fullName>Return_Error_No_Selection</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>No return lines selected error</shortDescription>
+        <value>Select at least one eligible line before submitting.</value>
+    </labels>
+    <labels>
+        <fullName>Return_Line_List_Heading</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Order lines section heading</shortDescription>
+        <value>Order lines</value>
+    </labels>
+    <labels>
+        <fullName>Return_Load_Error</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Order data loading failure</shortDescription>
+        <value>Order data could not be loaded. Check the buyer&apos;s OMS access and try again.</value>
+    </labels>
+    <labels>
+        <fullName>Return_No_Order_Lines</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>No visible order lines empty state</shortDescription>
+        <value>No order lines are available to review on this order.</value>
+    </labels>
+    <labels>
+        <fullName>Return_No_Orders</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>No visible orders empty state</shortDescription>
+        <value>No orders are available to review. Seed OMS order data and grant the test buyer access before trying again.</value>
+    </labels>
+    <labels>
+        <fullName>Return_Order_Line</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Order line caption</shortDescription>
+        <value>Order line</value>
+    </labels>
+    <labels>
+        <fullName>Return_Order_Select_Label</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Order selection label</shortDescription>
+        <value>Select an order</value>
+    </labels>
+    <labels>
+        <fullName>Return_Order_Select_Placeholder</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Order selection placeholder</shortDescription>
+        <value>Choose an order</value>
+    </labels>
+    <labels>
+        <fullName>Return_Page_Intro</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Return page introduction</shortDescription>
+        <value>Review order lines and choose the items you want to return.</value>
+    </labels>
+    <labels>
+        <fullName>Return_Page_Title</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Return page title</shortDescription>
+        <value>Start a return</value>
+    </labels>
+    <labels>
+        <fullName>Return_Quantity</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Return quantity label</shortDescription>
+        <value>Quantity to return</value>
+    </labels>
+    <labels>
+        <fullName>Return_Reason</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Return reason label</shortDescription>
+        <value>Reason</value>
+    </labels>
+    <labels>
+        <fullName>Return_Reason_Cut_Length</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Cut-to-length restriction reason</shortDescription>
+        <value>Cut-to-length products cannot be returned.</value>
+    </labels>
+    <labels>
+        <fullName>Return_Reason_Damaged</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Damaged reason choice</shortDescription>
+        <value>Damaged</value>
+    </labels>
+    <labels>
+        <fullName>Return_Reason_Defective</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Defective reason choice</shortDescription>
+        <value>Defective</value>
+    </labels>
+    <labels>
+        <fullName>Return_Reason_Eligible_Blanket</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Blanket release eligibility reason</shortDescription>
+        <value>Blanket release is within the extended return window.</value>
+    </labels>
+    <labels>
+        <fullName>Return_Reason_Eligible_Standard</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Standard window eligibility reason</shortDescription>
+        <value>Shipped within the standard return window.</value>
+    </labels>
+    <labels>
+        <fullName>Return_Reason_Not_Satisfied</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Not satisfied reason choice</shortDescription>
+        <value>Not satisfied</value>
+    </labels>
+    <labels>
+        <fullName>Return_Reason_Other</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Other reason choice</shortDescription>
+        <value>Other</value>
+    </labels>
+    <labels>
+        <fullName>Return_Reason_Outside_Window</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Shipment outside return window</shortDescription>
+        <value>Shipment is outside the applicable return window.</value>
+    </labels>
+    <labels>
+        <fullName>Return_Reason_Special_Order</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Special-order restriction reason</shortDescription>
+        <value>Special-order products cannot be returned.</value>
+    </labels>
+    <labels>
+        <fullName>Return_Reason_Warranty_Defective</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Defective product warranty route</shortDescription>
+        <value>Defective products must use the warranty path.</value>
+    </labels>
+    <labels>
+        <fullName>Return_Reason_Warranty_Gear</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Opened safety gear warranty route</shortDescription>
+        <value>Opened safety gear must use the warranty path.</value>
+    </labels>
+    <labels>
+        <fullName>Return_Reason_Warranty_Tool</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Used power tool warranty route</shortDescription>
+        <value>Used power tools must use the warranty path.</value>
+    </labels>
+    <labels>
+        <fullName>Return_Reason_Wrong_Item</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Wrong item reason choice</shortDescription>
+        <value>Wrong item</value>
+    </labels>
+    <labels>
+        <fullName>Return_Reason_Wrong_Quantity</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Wrong quantity return reason</shortDescription>
+        <value>Wrong quantity</value>
+    </labels>
+    <labels>
+        <fullName>Return_Remaining_Quantity</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Remaining quantity caption</shortDescription>
+        <value>Available to return</value>
+    </labels>
+    <labels>
+        <fullName>Return_Sample_Aerosol</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Sample hazmat product</shortDescription>
+        <value>Aerosol lubricant (hazmat)</value>
+    </labels>
+    <labels>
+        <fullName>Return_Sample_Blanket_Release</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Sample blanket release product</shortDescription>
+        <value>Blanket-order fittings release</value>
+    </labels>
+    <labels>
+        <fullName>Return_Sample_Defective_Part</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Sample defective product</shortDescription>
+        <value>Defective pump seal</value>
+    </labels>
+    <labels>
+        <fullName>Return_Sample_Drill</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Sample power tool</shortDescription>
+        <value>Cordless drill — used tool</value>
+    </labels>
+    <labels>
+        <fullName>Return_Sample_Fittings</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Sample fittings product</shortDescription>
+        <value>Industrial fittings</value>
+    </labels>
+    <labels>
+        <fullName>Return_Sample_Hose</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Sample cut-to-length product</shortDescription>
+        <value>Cut-to-length hose</value>
+    </labels>
+    <labels>
+        <fullName>Return_Sample_Old_Fittings</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Sample line outside the return window</shortDescription>
+        <value>Industrial fittings — older shipment</value>
+    </labels>
+    <labels>
+        <fullName>Return_Sample_Safety_Gear</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Sample opened safety gear</shortDescription>
+        <value>Opened safety goggles</value>
+    </labels>
+    <labels>
+        <fullName>Return_Sample_Special_Order</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Sample special-order product</shortDescription>
+        <value>Special-order assembly</value>
+    </labels>
+    <labels>
+        <fullName>Return_Select_Line</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Select a return line</shortDescription>
+        <value>Select line</value>
+    </labels>
+    <labels>
+        <fullName>Return_Selected_Count</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Selected lines caption</shortDescription>
+        <value>Selected lines:</value>
+    </labels>
+    <labels>
+        <fullName>Return_Shipment_Date_Missing</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Missing or invalid shipment date</shortDescription>
+        <value>Shipment date is missing or invalid; this line cannot be evaluated.</value>
+    </labels>
+    <labels>
+        <fullName>Return_Shipped</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Shipment date caption</shortDescription>
+        <value>Shipped</value>
+    </labels>
+    <labels>
+        <fullName>Return_Simulated_Notice</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Simulated submission note</shortDescription>
+        <value>Simulated result only — no ERP RMA was issued.</value>
+    </labels>
+    <labels>
+        <fullName>Return_Status_Blocked</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Restricted return status</shortDescription>
+        <value>Not eligible — product restriction</value>
+    </labels>
+    <labels>
+        <fullName>Return_Status_Eligible</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Eligible return status</shortDescription>
+        <value>Eligible for return</value>
+    </labels>
+    <labels>
+        <fullName>Return_Status_Outside_Window</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Outside return window status</shortDescription>
+        <value>Outside the return window</value>
+    </labels>
+    <labels>
+        <fullName>Return_Status_Warranty</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Warranty route status</shortDescription>
+        <value>Use warranty support</value>
+    </labels>
+    <labels>
+        <fullName>Return_Submission_Received</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Demo submission received</shortDescription>
+        <value>Demo request saved with reference</value>
+    </labels>
+    <labels>
+        <fullName>Return_Submit_Button</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Submit return button</shortDescription>
+        <value>Submit return request</value>
+    </labels>
+    <labels>
+        <fullName>Return_Submit_Error</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Submission failure message</shortDescription>
+        <value>The demo request could not be completed. Please try again.</value>
+    </labels>
+    <labels>
+        <fullName>Return_Training_Banner</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Training prototype notice</shortDescription>
+        <value>Training prototype — sample data only. This does not contact the ERP or create a live return.</value>
+    </labels>
+    <labels>
+        <fullName>Return_Confirm_Demo_Submit</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Confirm simulated return request</shortDescription>
+        <value>Confirm demo submission</value>
+    </labels>
+    <labels>
+        <fullName>Return_Demo_Fee_Label</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Illustrative fee placeholder label</shortDescription>
+        <value>Illustrative sample fee — placeholder only</value>
+    </labels>
+    <labels>
+        <fullName>Return_Demo_Fee_Total_Label</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Illustrative fee total label</shortDescription>
+        <value>Illustrative sample total</value>
+    </labels>
+    <labels>
+        <fullName>Return_Edit_Selection</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Return to edit selected lines</shortDescription>
+        <value>Edit selection</value>
+    </labels>
+    <labels>
+        <fullName>Return_Review_Button</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Open return review step</shortDescription>
+        <value>Review return</value>
+    </labels>
+    <labels>
+        <fullName>Return_Review_Disclaimer</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Demo-only fee and submission notice</shortDescription>
+        <value>Demo only. Fees below are placeholders, not calculated from order prices, account terms, or ERP policy. Confirmation saves a simulated request only; no live RMA is issued.</value>
+    </labels>
+    <labels>
+        <fullName>Return_Review_Eligibility_Changed</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Eligibility changed before review</shortDescription>
+        <value>Eligibility changed while reviewing this order. Check the selected lines and review again.</value>
+    </labels>
+    <labels>
+        <fullName>Return_Review_Heading</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Return review heading</shortDescription>
+        <value>Review your return</value>
+    </labels>
+    <labels>
+        <fullName>Return_Review_Intro</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Return review instructions</shortDescription>
+        <value>Check each selected line, quantity, reason, and illustrative fee before confirming.</value>
+    </labels>
+    <labels>
+        <fullName>Return_Review_Quantity</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Selected return quantity caption</shortDescription>
+        <value>Quantity to return</value>
+    </labels>
+    <labels>
+        <fullName>Return_Select_All_Eligible</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Select all return-eligible lines</shortDescription>
+        <value>Select all eligible items</value>
+    </labels>
+    <labels>
+        <fullName>Return_Select_All_Hint</fullName>
+        <categories>Returns</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Select eligible lines for review</shortDescription>
+        <value>Select eligible lines together, then review before confirming.</value>
+    </labels>
+</CustomLabels>
